@@ -1,0 +1,14 @@
+{
+    "name": "unimar/poo",
+    "autoload": {
+        "psr-4": {
+            "Unimar\\Poo\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "jv"
+        }
+    ],
+    "require": {}
+}
